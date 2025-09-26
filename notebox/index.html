@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Notes</h1>
+        
+        <div class="add-note">
+            <h2>Add New Note</h2>
+            <form id="noteForm" enctype="multipart/form-data">
+                <input type="text" id="noteTitle" placeholder="Note title..." required>
+                <textarea id="noteContent" placeholder="Write your note here..." required></textarea>
+                <input type="file" id="noteFile" accept="image/*">
+                <button type="submit">Save Note</button>
+            </form>
+        </div>
+        
+        <div class="notes-list">
+            <h2>My Notes</h2>
+            <div id="notesContainer">
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
